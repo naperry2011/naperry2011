@@ -1,12 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F,100:02569B&height=200&section=header&text=Nick%20Perry&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=CyberDad%20%C2%B7%20Mobile%2C%20Web%20and%20Cloud&descAlignY=65" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:61DAFB&height=200&section=header&text=Nick%20Perry&fontSize=60&fontColor=1a1a1a&animation=fadeIn&desc=CyberDad%20%C2%B7%20Mobile%2C%20Web%20and%20Cloud&descAlignY=65" />
-  <img alt="Nick Perry" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F,100:02569B&height=200&section=header&text=Nick%20Perry&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=CyberDad%20%C2%B7%20Mobile%2C%20Web%20and%20Cloud&descAlignY=65" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F%2C100:02569B&height=200&section=header&text=Nick%20Perry&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=CyberDad%20%C2%B7%20Mobile%2C%20Web%20and%20Cloud&descAlignY=65" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84%2C100:61DAFB&height=200&section=header&text=Nick%20Perry&fontSize=60&fontColor=1a1a1a&animation=fadeIn&desc=CyberDad%20%C2%B7%20Mobile%2C%20Web%20and%20Cloud&descAlignY=65" />
+  <img alt="Nick Perry" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F%2C100:02569B&height=200&section=header&text=Nick%20Perry&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=CyberDad%20%C2%B7%20Mobile%2C%20Web%20and%20Cloud&descAlignY=65" />
 </picture>
 
 # Hi, I'm Nick "CyberDad" Perry
 
-I build web and mobile apps that people actually use: card games from the cookout table, a wellness practice rooted in heritage, a reading journal, and a recruitment platform for foster care. Flutter and Next.js on the front, Supabase and the cloud underneath, AI in the workflow.
+I build web and mobile apps that people actually use: card games from the cookout table, a wellness practice rooted in heritage, a reading journal, and a home for a gaming and anime community. Flutter and Next.js on the front, Supabase and the cloud underneath, AI in the workflow.
 
 - Shipping right now: Flutter apps for Android and iOS, plus the Next.js sites behind them
 - Background: cloud and SRE (AWS, Terraform, Docker, Kubernetes, CI/CD)
@@ -134,15 +134,7 @@ We die together, we respawn together, nerds for life. A home of our own for peop
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-## GitHub Stats
-
-<a href="https://github.com/naperry2011">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=naperry2011&show_icons=true&theme=radical&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=naperry2011&show_icons=true&theme=default&hide_border=true" />
-    <img alt="naperry2011's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=naperry2011&show_icons=true&theme=radical&hide_border=true" />
-  </picture>
-</a>
+## GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/naperry2011/naperry2011/output/github-snake-dark.svg" />
@@ -164,7 +156,7 @@ We die together, we respawn together, nerds for life. A home of our own for peop
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@naperry2011)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F,100:02569B&height=120&section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:61DAFB&height=120&section=footer" />
-  <img alt="" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F,100:02569B&height=120&section=footer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F%2C100:02569B&height=120&section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84%2C100:61DAFB&height=120&section=footer" />
+  <img alt="" width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4A2F%2C100:02569B&height=120&section=footer" />
 </picture>
