@@ -88,10 +88,12 @@ A community longevity practice inspired by the world's longest-lived cultures. F
 </td>
 <td width="50%" valign="top">
 
-### [Porchlight](https://github.com/naperry2011/Foster-Care) &middot; [Live](https://porchlightfostercare.org)
-Recruitment software for foster care agencies. Capture interest at community events, nurture "not yet" for years, and trace every licensed home back to where it started. Built in response to Arizona's foster home shortage.
+<a href="https://github.com/naperry2011/NerddomUnited"><img src="https://raw.githubusercontent.com/naperry2011/NerddomUnited/HEAD/docs/readme/home-desktop.webp" alt="Nerddom United home page" width="100%"></a>
 
-`Next.js 16` `TypeScript` `Supabase + RLS`
+### [Nerddom United](https://github.com/naperry2011/NerddomUnited) &middot; [Live](https://www.nerddomunited.com)
+We die together, we respawn together, nerds for life. A home of our own for people who game, watch anime and roll dice: our feed, our scores, our game nights. No ads, no algorithm. Live on the web with a Flutter app for Android.
+
+`Next.js 16` `React 19` `Supabase` `Flutter`
 
 </td>
 </tr>
